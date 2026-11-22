@@ -27,3 +27,5 @@ That may actually be it? Somehow?
   (there is a switch in the back by the power cord, it should be left on, 
   turn on with the key. If necessary pull up the emergency stop)
 - Turn on the computer...
+- Set focus: about 24 mm below the nozzle (current best guess, Nov 21, 2026).
+  Use the 24 mm side of the 24 mm x 39 mm rectangle gauge.

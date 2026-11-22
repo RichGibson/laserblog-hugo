@@ -234,6 +234,10 @@ each corner. Where the line is thinnest is where the beam is in focus.
 The farther the beam travels, the lower the focus. My 1" focus gauge is right
 for lower right and about 9 mm off at upper left.
 
+**Current best guess (Nov 21, 2026):** focus is about 24 mm below the nozzle.
+I made a rectangle gauge, 24 mm x 39 mm, and use the 24 mm side to set the
+height.
+
 The raw beam changes size too. Tape on mirror 2, one pulse with the gantry near
 the tube and one far: the near mark was bigger and ring-shaped, the far one
 smaller and solid.
