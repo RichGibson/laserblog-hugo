@@ -79,6 +79,12 @@ theme = "PaperMod"
   url = "/posts/about-rich/"
   weight = 50
 
+[[menus.main]]
+  identifier = "nav-laserlove"
+  name = "Laser Love"
+  url = "https://laserloveandbeer.com/"
+  weight = 60
+
 [module]
   [[module.mounts]]
     source = "content/scaleindependent"

@@ -89,3 +89,25 @@
         height: 180px;
     }
 }
+
+/* ── Heading color: feedrater.com blue (#38bdf8) ──
+   Exact blue on dark backgrounds; a deeper shade of it on light ones,
+   because #38bdf8 on white is too faint to read (2.1:1 contrast). */
+:root {
+    --heading: #0284c7;
+}
+:root[data-theme="dark"] {
+    --heading: #38bdf8;
+}
+.post-title,
+.page-header h1,
+.first-entry .entry-header h1,
+.entry-header h2,
+.post-content h1,
+.post-content h2,
+.post-content h3,
+.post-content h4,
+.post-content h5,
+.post-content h6 {
+    color: var(--heading);
+}
