@@ -56,6 +56,19 @@ If a push ever doesn't show up, build and deploy by hand:
 hugo && npx wrangler deploy
 ```
 
+## scaleindependent.com (second site from this repo)
+
+This repo also builds scaleindependent.com, using only the Scale Independent content:
+`content/scaleindependent/` (served at `/posts/`), `til/`, `family/`, `photo_projects/`, `photos.md`, and four top-level posts listed in `hugo.scaleindependent.toml`. Laser posts are not included.
+
+```
+hugo server --config hugo.scaleindependent.toml --renderToMemory   # preview (without --renderToMemory it writes into public/)
+hugo --config hugo.scaleindependent.toml -d public-scaleindependent
+npx wrangler deploy -c wrangler.scaleindependent.toml    # deploy
+```
+
+To put a new top-level post on scaleindependent.com, either save it in `content/scaleindependent/` or add its filename to the `files` list in `hugo.scaleindependent.toml`. New TIL posts: `./til.sh <topic> "Title"`.
+
 ## Architecture
 
 - **Generator:** Hugo (extended). Built locally with v0.162.0.

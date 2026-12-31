@@ -1,0 +1,102 @@
+# Build config for scaleindependent.com, from the same content as laserloveandbeer.com.
+#   hugo --config hugo.scaleindependent.toml -d public-scaleindependent
+# Only the content mounted below is included; laser posts stay on laserloveandbeer.com.
+
+baseURL = "https://scaleindependent.com/"
+languageCode = "en-us"
+title = "Scale Independent"
+theme = "PaperMod"
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+  [markup.highlight]
+    style = "monokai"
+    noClasses = false
+
+[pagination]
+  pagerSize = 10
+
+[taxonomies]
+  category = "categories"
+  tag = "tags"
+
+[params]
+  env = "production"
+  author = "Rich Gibson"
+  description = "Making the world better by changing the way you see."
+
+  ShowReadingTime = true
+  ShowBreadCrumbs = true
+  ShowPostNavLinks = true
+  ShowShareButtons = false
+  ShowCodeCopyButtons = true
+  ShowToc = false
+  ShowRssButtonInSectionTermList = true
+  defaultTheme = "auto"
+
+  [params.homeInfoParams]
+    Title = "Scale Independent"
+    Content = "Maps, gigapans, code, culture, and the occasional poem."
+
+  [params.cover]
+    hidden = false
+    hiddenInList = false
+    hiddenInSingle = false
+
+[[params.socialIcons]]
+  name = "github"
+  url = "https://github.com/RichGibson"
+
+[[menus.main]]
+  identifier = "nav-posts"
+  name = "Posts"
+  url = "/posts/"
+  weight = 10
+
+[[menus.main]]
+  identifier = "nav-til"
+  name = "TIL"
+  url = "/til/"
+  weight = 20
+
+[[menus.main]]
+  identifier = "nav-photos"
+  name = "Photos"
+  url = "/photo_projects/"
+  weight = 30
+
+[[menus.main]]
+  identifier = "nav-maps"
+  name = "Maps"
+  url = "/categories/maps/"
+  weight = 40
+
+[[menus.main]]
+  identifier = "nav-about"
+  name = "About"
+  url = "/posts/about-rich/"
+  weight = 50
+
+[module]
+  [[module.mounts]]
+    source = "content/scaleindependent"
+    target = "content/posts"
+  [[module.mounts]]
+    source = "content"
+    target = "content/posts"
+    files = ["/1973-1976-were-hard-on-america.md", "/blog-pivot.md", "/computing_infused_objects.md", "/ogr2ogr_kids.md", "/pelican_title_list.md"]
+  [[module.mounts]]
+    source = "content"
+    target = "content"
+    files = ["/photos.md"]
+  [[module.mounts]]
+    source = "content/til"
+    target = "content/til"
+  [[module.mounts]]
+    source = "content/family"
+    target = "content/family"
+  [[module.mounts]]
+    source = "content/photo_projects"
+    target = "content/photo_projects"

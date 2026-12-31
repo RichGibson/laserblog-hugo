@@ -1,0 +1,8 @@
+# Deploys scaleindependent.com. Build first:
+#   hugo --config hugo.scaleindependent.toml -d public-scaleindependent
+#   npx wrangler deploy -c wrangler.scaleindependent.toml
+name = "scaleindependent-com"
+compatibility_date = "2026-12-30"
+
+[assets]
+directory = "public-scaleindependent"
